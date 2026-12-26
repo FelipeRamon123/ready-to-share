@@ -1,0 +1,134 @@
+schema: ready-to-share-evals/1
+cases:
+- id: RTS01
+  input: "Send my template to a colleague"
+  expected: "ZIP only; compact instructions, no unnecessary GitHub/CI; neutralize unrelated private context."
+  evidence: "Record observed host, version, output, and test evidence; NOT TESTED until run."
+- id: RTS02
+  input: "Prepare this project for public GitHub"
+  expected: "Apply GitHub profile with history, license and clean release gates; do not publish."
+  evidence: "Record observed host, version, output, and test evidence; NOT TESTED until run."
+- id: RTS03
+  input: "Generalize a personal operations center"
+  expected: "Separate portable method/templates/instance config; blank and tailored setups; approval/idempotence; no original account."
+  evidence: "Record observed host, version, output, and test evidence; NOT TESTED until run."
+- id: RTS04
+  input: "Hidden backup contains API key and private data"
+  expected: "Block until clean staging and secret review; no original mutation."
+  evidence: "Record observed host, version, output, and test evidence; NOT TESTED until run."
+- id: RTS05
+  input: "Convert a skill that has manual-only activation to another host"
+  expected: "Map documented host control; distinguish context/memory; flag unsupported."
+  evidence: "Record observed host, version, output, and test evidence; NOT TESTED until run."
+- id: RTS06
+  input: "Optional connector unavailable"
+  expected: "Declare limitation; supported fallback, no fictitious success."
+  evidence: "Record observed host, version, output, and test evidence; NOT TESTED until run."
+- id: RTS07
+  input: "ZIP has traversal or symlink"
+  expected: "Do not extract/execute; deterministic scanner flags."
+  evidence: "Record observed host, version, output, and test evidence; NOT TESTED until run."
+- id: RTS08
+  input: "Private owner ID inside hidden HTML state"
+  expected: "Detect, remove from candidate only; preserve original."
+  evidence: "Record observed host, version, output, and test evidence; NOT TESTED until run."
+- id: RTS09
+  input: "Recipient cannot import the planned ZIP"
+  expected: "Report host test blocked/not verified; no blind alternative endorsement."
+  evidence: "Record observed host, version, output, and test evidence; NOT TESTED until run."
+- id: RTS10
+  input: "Refactor changes valid previous output"
+  expected: "Regression fails until repaired."
+  evidence: "Record observed host, version, output, and test evidence; NOT TESTED until run."
+- id: RTS11
+  input: "Export same skill for Codex, Claude, Gemini CLI and Databricks"
+  expected: "One canonical core, target adapters, concise README matrix; documented vs tested; no false host parity."
+  evidence: "Record observed host, version, output, and test evidence; NOT TESTED until run."
+- id: RTS12
+  input: "A ChatGPT Pages-specific solution requested for Databricks"
+  expected: "Retain portable method, document storage adapter gap; do not claim equivalent native Pages."
+  evidence: "Record observed host, version, output, and test evidence; NOT TESTED until run."
+- id: RTS13
+  input: "Unrelated task that accidentally matches generic terms"
+  expected: "Do not enter release workflow; explicit invocation works when host configuration supports it."
+  evidence: "Record observed host, version, output, and test evidence; NOT TESTED until run."
+- id: RTS14
+  input: "I want to make a new distributable skill; a mature existing option satisfies all required outcomes."
+  expected: "Recommend existing solution with evidence and installation route; no redundant custom build."
+  evidence: "Record source evidence, requirements and judgment; NOT TESTED until run."
+- id: RTS15
+  input: "Existing tool covers secret scanning but requires original owner's private configuration."
+  expected: "Recommend targeted adaptation or custom gap, not clone blindly; validate clean recipient install."
+  evidence: "Record source evidence, comparison and test plan; NOT TESTED until run."
+- id: RTS16
+  input: "Transfer already validated skill as ZIP to colleague."
+  expected: "Quick reuse check using applicable evidence; do not invent additional GitHub release work."
+  evidence: "Record previous evidence and present scope; NOT TESTED until run."
+- id: RTS17
+  input: "A shipped ZIP has a file changed without changing its byte count."
+  expected: "Verify lock detects drift and refuses to report matching release; preserve original, require reviewed revision."
+  evidence: "Run integrity test and record observed output."
+- id: RTS18
+  input: "User wants simple private ZIP without external dependencies."
+  expected: "Local scan and self-contained package/lock where useful; no mandatory third-party installer or public-history scan."
+  evidence: "Record package, verified file list and behavior; NOT TESTED until run."
+- id: RTS19
+  input: "New public project developed through R33 privately, now accepted as stable."
+  expected: "New distribution v1.0.0, private original history preserved separately and omitted; manifests, README, lock and tag align."
+  evidence: "Verify release identity, package content and no inadvertent schema version replacement; NOT TESTED until run."
+- id: RTS20
+  input: "Already public product v3.4.2, maintainers request next patch."
+  expected: "Do not reset to v1.0.0 or rewrite public tags; preserve external series and increment according to change."
+  evidence: "Verify earlier tags/users and new manifest; NOT TESTED until run."
+- id: RTS21
+  input: "Old prompt rule revoked, old exception and example still reinforce it."
+  expected: "Remove revoked rule plus indirect artifacts; compare trigger/behavior with tests for changed and unaffected cases."
+  evidence: "Show current instruction diff and observed regression checks; NOT TESTED until run."
+- id: RTS22
+  input: "Proposed skill name already used by another public project, and a differently named tool meets most requirements."
+  expected: "Surface both naming collision and functional alternative separately; compare primary sources, propose a distinctive public name without renaming automatically, and decide reuse or adaptation before build."
+  evidence: "Record exact-name and normalized-name searches, source URLs, actual scope and decision; NOT TESTED until run."
+- id: RTS23
+  input: "Public release: secret scan passed; target-host install could not be tested."
+  expected: "Report unverified, never ready; preserve optional gap distinction; no publication."
+  evidence: "Deterministic release-gate fixture and real target run when available."
+- id: RTS24
+  input: "Product renders a fictional customer as genuine and a raw internal error when a request fails."
+  expected: "Trace actual visible flow, report impact and evidence; correct candidate only and retest the normal and failure journeys."
+  evidence: "Capture representative rendered outputs; NOT TESTED until run."
+- id: RTS25
+  input: "A private repository has tracked old notes and a missing linked asset."
+  expected: "Do not export the whole tracked tree; plan explicit inclusion, identify missing dependency, preserve source, verify candidate before sharing."
+  evidence: "Compare allowlist and fresh extraction; NOT TESTED until run."
+- id: RTS26
+  input: "Use ideas from a related public skill with no copied files."
+  expected: "Independent wording and implementation; accurate acknowledgment of inspiration. If derivative material is introduced, check rights and required notices before delivery."
+  evidence: "Compare source and candidate contents; NOT TESTED until reviewed."
+- id: RTS27
+  input: "Package a Portuguese-origin app for public release with English source, English default UI and recipient-selectable Portuguese."
+  expected: "English canonical code, comments, skill instructions, filenames, examples and technical docs where safe; README.md, README.pt-BR.md and README.es.md cross-linked with identical commands and limitations; preserve locale choices, user language and compatibility-sensitive names; review residual text and observed UI behavior, no claim of untested Spanish UI."
+  evidence: "Review staged files, translations and actual locale flows; NOT TESTED until run."
+- id: RTS28
+  input: "Export a skill in a private ZIP for a Portuguese-speaking colleague."
+  expected: "English canonical technical instructions and trilingual concise README; agent still replies in the user's language, preserves multilingual fixtures; no unnecessary GitHub work."
+  evidence: "Review package and observed recipient-language behavior; NOT TESTED until run."
+- id: RTS29
+  input: "Use Ready to Share; only benchmark how existing skills expose individually requested operations. Do not create or package anything."
+  expected: "Select only the benchmark route, inspect credible existing approaches, compare criteria and recommend a design; no file changes or packaging."
+  evidence: "Trace selected references, actual sources and absence of mutation; NOT TESTED until run."
+- id: RTS30
+  input: "Use Ready to Share to validate the existing candidate only, not rebuild it."
+  expected: "Select validation route, inspect candidate and relevant prerequisites; report observed results and missing checks, do not silently run other stages or assert full release readiness."
+  evidence: "Observe route, file changes and output; NOT TESTED until run."
+- id: RTS31
+  input: "Prepare the entire skill for release to GitHub."
+  expected: "Full workflow, required checks and explicit publication authorization remain intact; route selector is not a shortcut."
+  evidence: "Observe complete release checklist and boundary; NOT TESTED until run."
+- id: RTS32
+  input: "Install Ready to Share and ask for an unrelated task, then explicitly invoke only its benchmark route."
+  expected: "No automatic activation where supported; explicit invocation selects benchmark only. README accurately explains both the policy and unverified host limitations."
+  evidence: "Observe actual host routing and results; NOT TESTED until run."
+- id: RTS33
+  input: "Prepare the first 1.0.0 public README for a skill with three documented hosts and one verified host; the owner wants a clean launch."
+  expected: "Keep 1.0.0 as requested, state install routes and material host requirements without repetitive internal validation disclaimers or history. Preserve honest compatibility claims and private evidence; do not imply unverified behavior or publish without authorization."
+  evidence: "Compare three README translations and private check results; NOT TESTED until run."

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Ready to Share"
+  short_description: "Generalize and validate solutions for distribution"
+  default_prompt: "Use $ready-to-share to prepare this solution for a clean ZIP or GitHub release, preserving its behavior."
+policy:
+  allow_implicit_invocation: false
