@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ready-to-share",
+  "version": "1.0.0",
+  "description": "Generalize personalized skills, plugins, agents, templates and software into reproducible distribution packages. Two profiles: private ZIP and public GitHub readiness.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Ready to Share",
+        "shortDescription": "Generalize, sanitize and validate for distribution",
+        "longDescription": "Prepare a standalone candidate from a tailored solution. Audit functionality, private state and prompt debt, select ZIP handoff or GitHub release, and verify a clean installation before distribution.",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "Use $ready-to-share to prepare this solution for a ZIP handoff or GitHub release."
+      }
+    }
+  }
+}

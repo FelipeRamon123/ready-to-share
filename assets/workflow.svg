@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" role="img" aria-labelledby="title desc">
+<title id="title">Ready to Share workflow</title><desc id="desc">Benchmark and select reuse or prepare a tailored solution for distribution. Generalize, audit and validate, then choose ZIP or GitHub.</desc>
+<rect width="960" height="530" rx="16" fill="#f7f3ec"/>
+<g font-family="Arial, sans-serif" fill="#28231f">
+<text x="48" y="47" font-size="14" font-weight="700" letter-spacing="2.1" fill="#8b4b34">AGENT SKILL</text>
+<text x="48" y="91" font-family="Georgia, serif" font-size="38" font-weight="bold">Ready to Share</text><text x="48" y="118" font-size="17" fill="#5c5148">From a personalized solution to a reusable package</text>
+<rect x="48" y="148" width="864" height="49" rx="8" fill="#30483f"/><text x="480" y="179" font-size="17" text-anchor="middle" font-weight="700" fill="#fff">Benchmark · reuse, adapt or build</text>
+<path d="M480 197v25" stroke="#30483f" stroke-width="2"/><path d="m475 216 5 6 5-6" fill="none" stroke="#30483f" stroke-width="2"/>
+<g fill="#fff" stroke="#c7beb1"><rect x="48" y="227" width="205" height="100" rx="8"/><rect x="268" y="227" width="205" height="100" rx="8"/><rect x="488" y="227" width="205" height="100" rx="8"/><rect x="708" y="227" width="204" height="100" rx="8"/></g>
+<g font-size="14" fill="#8b4b34" font-weight="700"><text x="66" y="251">01</text><text x="286" y="251">02</text><text x="506" y="251">03</text><text x="726" y="251">04</text></g>
+<g font-size="16" font-weight="700"><text x="66" y="277">Inventory</text><text x="286" y="277">Generalize</text><text x="506" y="277">Audit</text><text x="726" y="277">Validate</text></g>
+<g font-size="13.5" fill="#5c5148"><text x="66" y="302">Preserve behavior</text><text x="286" y="302">Separate private state</text><text x="506" y="302">Secrets &amp; prompt debt</text><text x="726" y="302">Evidence &amp; portability</text></g>
+<path d="M253 277h15M473 277h15M693 277h15" stroke="#8b4b34" stroke-width="2"/>
+<path d="M480 327v25M260 352h440M260 352v21M700 352v21" fill="none" stroke="#30483f" stroke-width="2"/>
+<rect x="48" y="373" width="424" height="90" rx="10" fill="#e8b098"/><rect x="488" y="373" width="424" height="90" rx="10" fill="#30483f"/>
+<text x="70" y="409" font-size="23" font-family="Georgia, serif" font-weight="bold">Private ZIP</text><text x="70" y="435" font-size="14">Standalone handoff</text>
+<text x="510" y="409" font-size="23" font-family="Georgia, serif" font-weight="bold" fill="#fff">Public GitHub</text><text x="510" y="435" font-size="14" fill="#f7f3ec">Source, documentation and license</text>
+<text x="48" y="496" font-size="12.5" fill="#5c5148">Run the full workflow or invoke any operation independently.</text><text x="912" y="496" font-size="12.5" fill="#5c5148" text-anchor="end">v1.0.0 · MIT</text>
+</g></svg>
